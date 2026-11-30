@@ -285,7 +285,7 @@
       transition: none;
     }
     .playlist-mode-guide {
-      color-scheme: light;
+      color-scheme: dark;
       position: fixed;
       inset: auto 0 0;
       width: min(100%, var(--column));
@@ -296,7 +296,7 @@
       overflow: visible;
       border: 0;
       background: transparent;
-      color: #252525;
+      color: var(--text);
       text-align: left;
     }
     .playlist-mode-guide::backdrop { background: #0006; }
@@ -314,8 +314,8 @@
       padding: 12px 14px calc(14px + var(--safe-bottom));
       overflow: auto;
       border-radius: 22px 22px 0 0;
-      background: #fff;
-      box-shadow: 0 -8px 24px #0002;
+      background: var(--sheet);
+      box-shadow: 0 -8px 24px #0007;
     }
     .playlist-mode-guide[open] .playlist-mode-sheet { animation: playlist-guide-enter .24s ease-out both; }
     @keyframes playlist-guide-enter {
@@ -323,7 +323,7 @@
       to { transform: translateY(0); }
     }
     .playlist-mode-sheet .sheet-header { padding-left: 5px; }
-    .playlist-mode-sheet .sheet-header button:hover { background: #f1f1f1; }
+    .playlist-mode-sheet .sheet-header button:hover { background: #ffffff14; }
     .playlist-mode-options { display: grid; gap: 4px; }
     .before-player .playlist-mode-options button[data-playlist-mode="mix"] { display: none; }
     .playlist-mode-options button {
@@ -337,8 +337,9 @@
       text-align: left;
       font-size: 14px;
     }
-    .playlist-mode-options button:hover { background: #f5f5f5; }
-    .playlist-mode-options button[aria-pressed="true"] { background: #eeeeee; }
+    .playlist-mode-options button:hover { background: #ffffff10; }
+    .playlist-mode-options button[aria-pressed="true"] { background: #404040; }
+    .playlist-mode-guide button:focus-visible { outline-color: #8ebfff; }
     .playlist-mode-options button[aria-pressed="true"]::after {
       content: "";
       flex: 0 0 14px;
